@@ -1,5 +1,7 @@
 modules:
   default:
+    roots:
+      lmod: $spack/share/spack/lmod
     'enable:':
     - lmod
     lmod:
