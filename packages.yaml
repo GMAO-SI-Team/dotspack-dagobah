@@ -167,6 +167,14 @@ packages:
   mpi:
     require: openmpi+fortran
 
+  nag:
+    externals:
+    - spec: nag@7.2.7243
+      prefix: /Users/mathomp4/installed/Core/nag/7.2.43
+      extra_attributes:
+        compilers:
+          fortran: /Users/mathomp4/installed/Core/nag/7.2.43/bin/nagfor
+
   netcdf-c:
     variants: +dap
 
